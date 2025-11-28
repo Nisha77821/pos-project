@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sales Transaction - POS Dashboard</title>
+       <link rel="stylesheet" href="style.css"> 
+       <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+        <link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet">   
+</head>
+<body>
+    <div class="container">
+        <!-- Sidebar -->
+        <div class="sidebar">
+            <div class="logo">
+                <div class="logo-icon"><img src="images/image-13.png" alt="logo"></div>
+                <span>konteks</span>
+            </div>
+
+            <div class="search-box">
+                <span class="search-icon"><i class="fas fa-search search-icon"></i></span>
+                <input type="text" placeholder="Search">
+            </div>
+
+            <div class="menu-section">Menu</div>
+            
+            <div class="menu-item">
+                <span><i class="fa-solid fa-house"></i></i></span>
+                <span>Dashboard</span>
+            </div>
+
+            <div class="menu-item">
+                <span><i class="fas fa-boxes"></i></span>
+                <span>Inventory</span>
+                <span style="margin-left: auto;">▼</span>
+            </div>
+
+            <div class="menu-item">
+                <span><i class="ri-bar-chart-2-line"></i></span>
+                <span>Sales</span>
+                <span style="margin-left: auto;">▲</span>
+            </div>
+
+            <div class="menu-item nested active">
+                <span><i class="ri-shopping-cart-2-line"></i></span>
+                <span>Sales Transaction</span>
+            </div>
+
+            <div class="menu-item nested">
+                <span><i class="ri-shopping-cart-2-line"></i></span>
+                <span>Sales Orders</span>
+            </div>
+
+            <div class="menu-item nested">
+                <span><i class="ri-file-list-line"></i></span>
+                <span>Invoice</span>
+            </div>
+
+            <div class="menu-item nested">
+                <span><i class="ri-team-line"></i></span>
+                <span>Customers</span>
+            </div>
+
+            <div class="menu-item">
+                <span><i class="ri-shopping-bag-line"></i></span>
+                <span>Purchase</span>
+                <span style="margin-left: auto;">▼</span>
+            </div>
+
+            <div class="menu-item">
+                <span><i class="ri-user-2-line"></i></span>
+                <span>Customer Portal</span>
+                <span style="margin-left: auto;">▼</span>
+            </div>
+
+            <div class="menu-item">
+                <span><i class="ri-exchange-box-line"></i></span>
+                <span>Integrations</span>
+                <span style="margin-left: auto; font-size: 8px; background: #e0e0e0; padding: 2px 6px; border-radius: 4px;"> Coming soon</span>
+            </div>
+
+            <div class="menu-item">
+                <span><i class="ri-wallet-line"></i></span>
+                <span>Wallet</span>
+            </div>
+
+            <div class="menu-item">
+                <span><i class="ri-line-chart-line"></i></span>
+                <span>Report</span>
+                <span style="margin-left: auto;">▼</span>
+            </div> <br><br><br><br>
+
+            <div style="margin-top: 30px;">
+                <div class="menu-item">
+                    <span><i class="ri-settings-line"></i></span>
+                    <span>Settings</span>
+                </div>
+
+                <div class="menu-item">
+                    <span><i class="ri-logout-box-line"></i></span>
+                    <span>Log out</span>
+                </div>
+            </div>
+
+            <div class="user-profile" style="margin-top: 20px;">
+                <div class="user-avatar">
+                    <img src="images/image-12.jpeg" alt="user">
+                </div>
+                <div class="user-info">
+                    <h4>Hanin Dhiya</h4>
+                    <p>Admin</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Content -->
+        <div class="main-content">
+            <div class="header">
+                <div class="header-left">
+                     <h1>Sales Transaction</h1>
+                     <p>February 18, 2025</p>
+                </div>
+               <div class="search-bar">
+                  <span class="search-icon"> <i class="fas fa-search search-icon"></i></span>
+                  <input type="text" placeholder="Search...">
+              </div>
+            </div>
+            <div class="category-tabs">
+                <div class="category-tab active">
+                    <h3>All Product</h3>
+                    <p>1200 items</p>
+                </div>
+                <div class="category-tab">
+                    <h3>Foods</h3>
+                    <p>12 items</p>
+                </div>
+                <div class="category-tab">
+                    <h3>Beverage</h3>
+                    <p>12 items</p>
+                </div>
+                <div class="category-tab">
+                    <h3>Other</h3>
+                    <p>12 items</p>
+                </div>
+            </div>
+
+            <div class="products-grid">
+                <div class="product-card add-product-card">
+                    <div style="font-size: 40px; margin-bottom: 10px;">+</div>
+                    <div style="font-size: 13px; color: #666;">Add New Product</div>
+                </div>
+
+                <div class="product-card selected">
+                    <img src="images/image-1.jpeg" alt="Healthy Salad" class="product-image">
+                    <div class="product-info">
+                        <div class="product-name">Healthy Salad</div>
+                        <div class="product-price">
+                            <span class="price-current">Rp 10,000</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <img src="images/image-2.jpeg" alt="Healthy Salad Avocado" class="product-image">
+                    <div class="product-info">
+                        <div class="product-name">Healthy Salad Avoc...</div>
+                        <div class="product-price">
+                            <span class="price-current">Rp 10,000</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <img src="images/image-3.jpeg" alt="Tsunami Salmon" class="product-image">
+                    <div class="product-info">
+                        <div class="product-name">Tsunami Salmon</div>
+                        <div class="product-price">
+                            <span class="price-current">Rp 10,000</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <img src="images/image-4.jpg" alt="Tropical Smoothies" class="product-image">
+                    <div class="product-info">
+                        <div class="product-name">Tropical Smoothies</div>
+                        <div class="product-price">
+                            <span class="price-current">Rp 10,000</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card selected">
+                    <img src="images/image-5.jpeg" alt="Smooky Beef" class="product-image">
+                    <div class="product-info">
+                        <div class="product-name">Smooky Beef</div>
+                        <div class="product-price">
+                            <span class="price-original">Rp 30,000</span>
+                            <span class="discount-badge">30% Off</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="price-current">Rp 10,000</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <img src="images/image-6.jpg" alt="Salmon Coco Sauce" class="product-image">
+                    <div class="product-info">
+                        <div class="product-name">Salmon Coco Sauce</div>
+                        <div class="product-price">
+                            <span class="price-current">Rp 10,000</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <img src="images/image-7.jpeg" alt="Indomie Seafood" class="product-image">
+                    <div class="product-info">
+                        <div class="product-name">Indomie Seafood</div>
+                        <div class="product-price">
+                            <span class="price-current">Rp 10,000</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <img src="images/image-8.jpeg" alt="Indomie Soto" class="product-image">
+                    <div class="product-info">
+                        <div class="product-name">Indomie Soto</div>
+                        <div class="product-price">
+                            <span class="price-current">Rp 10,000</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <img src="images/image-9.jpeg" alt="Japanese Rice Bowl" class="product-image">
+                    <div class="product-info">
+                        <div class="product-name">Japanese Rice Bowl</div>
+                        <div class="product-price">
+                            <span class="price-current">Rp 10,000</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <img src="images/image-10.jpeg" alt="Kimchi Rice" class="product-image">
+                    <div class="product-info">
+                        <div class="product-name">Kimchi Rice</div>
+                        <div class="product-price">
+                            <span class="price-current">Rp 10,000</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <img src="images/image-11.jpeg" alt="Tsunami Beef Egg" class="product-image">
+                    <div class="product-info">
+                        <div class="product-name">Tsunami Beef Egg</div>
+                        <div class="product-price">
+                            <span class="price-current">Rp 10,000</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Order Panel -->
+        <div class="order-panel">
+            <h2 class="order-header">Detail Order</h2>
+
+            <div class="customer-select">
+                <label>Customer</label>
+                <select>
+                    <option>Type or Select Customer</option>
+                </select>
+            </div>
+
+            <div class="order-items-header">Your order :</div>
+
+            <div class="order-item">
+                <img src="images/image-1.jpeg" alt="Healthy Salad" class="item-image">
+                <div class="item-details">
+                    <div class="item-name">Healthy Salad</div>
+                    <div class="item-price-info">
+                        <span class="item-original-price">Rp 30,000</span>
+                        <span class="item-discount">30% Off</span>
+                    </div>
+                    <div class="quantity-control">
+                        <button class="qty-btn">−</button>
+                        <span class="qty-value">1</span>
+                        <button class="qty-btn">+</button>
+                        <span style="flex: 1;"></span>
+                        <span class="item-total">Rp 10,000</span>
+                    </div>
+                </div>
+                <div class="delete-btn"><i class="fa-solid fa-trash"></i></div>
+            </div>
+
+            <div class="order-item">
+                <img src="images/image-5.jpeg" alt="Smooky Beef" class="item-image">
+                <div class="item-details">
+                    <div class="item-name">Smooky Beef</div>
+                    <div style="height: 8px;"></div>
+                    <div class="quantity-control">
+                        <button class="qty-btn">−</button>
+                        <span class="qty-value">1</span>
+                        <button class="qty-btn">+</button>
+                        <span style="flex: 1;"></span>
+                        <span class="item-total">Rp 10,000</span>
+                    </div>
+                </div>
+                <div class="delete-btn"><i class="fa-solid fa-trash"></i></div>
+            </div>
+            <br><br><br><br><br>
+
+            <div class="order-summary">
+                <div class="summary-row">
+                    <span style="color: #666;">Subtotal (2)</span>
+                    <span style="font-weight: 600;">Rp 20,000</span>
+                </div>
+                <div class="summary-row">
+                    <span style="color: #666;">Service Tax</span>
+                    <span style="font-weight: 600;">Rp 2,000</span>
+                </div> 
+                <div class="summary-row total">
+                    <span>Total payment</span>
+                    <span>Rp 22,000</span>
+                </div>
+            </div>
+
+            <div class="payment-method">
+                <label>Payment method: *</label>
+                <select class="payment-select">
+                    <option>Cash</option>
+                    <option>Credit Card</option>
+                    <option>Debit Card</option>
+                    <option>E-Wallet</option>
+                </select>
+            </div>
+
+            <button class="make-order-btn">Make Order<i class="fa-regular fa-paper-plane"></i></button>
+        </div>
+    </div>
+</body>
+</html>
